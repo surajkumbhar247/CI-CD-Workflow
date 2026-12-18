@@ -1,0 +1,21 @@
+version: 0.2
+
+phases:
+  pre_build:
+    commands:
+      - echo "Starting HTML website deployment"
+      - test -f index.html
+
+  build:
+    commands:
+      - echo "Validating HTML file"
+      - grep -q "<html" index.html
+      - echo "HTML validation successful"
+
+  post_build:
+    commands:
+      - echo "Website build completed successfully"
+
+artifacts:
+  files:
+    - index.html
