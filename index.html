@@ -1,128 +1,659 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Resume and portfolio of Suraj Vijay Kumbhar, Computer Engineering graduate." />
-  <title>Suraj Vijay Kumbhar | Resume</title>
-  <style>
-    :root { --bg:#f4f7fb; --card:#ffffff; --ink:#172033; --muted:#617087; --accent:#2563eb; --line:#e5eaf2; }
-    * { box-sizing:border-box; }
-    html { scroll-behavior:smooth; }
-    body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--ink); background:var(--bg); line-height:1.65; }
-    a { color:var(--accent); text-decoration:none; }
-    a:hover { text-decoration:underline; }
-    .wrap { max-width:1000px; margin:32px auto; padding:0 18px; }
-    .hero { background:linear-gradient(135deg,#14213d,#1e40af); color:white; padding:38px; border-radius:18px; box-shadow:0 12px 30px rgba(23,32,51,.12); }
-    .hero h1 { margin:0 0 8px; font-size:clamp(28px,5vw,42px); line-height:1.15; }
-    .hero .role { margin:0 0 18px; color:#dbeafe; font-size:18px; }
-    .contact { display:flex; flex-wrap:wrap; gap:10px 18px; font-size:14px; }
-    .contact a { color:#fff; overflow-wrap:anywhere; }
-    .layout { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:18px; }
-    section { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:24px; box-shadow:0 4px 14px rgba(23,32,51,.04); }
-    section.wide { grid-column:1 / -1; }
-    h2 { font-size:18px; margin:0 0 14px; padding-bottom:10px; border-bottom:2px solid var(--line); letter-spacing:.04em; text-transform:uppercase; }
-    h3 { font-size:16px; margin:0 0 4px; }
-    .muted { color:var(--muted); font-size:14px; }
-    p { margin:8px 0; }
-    ul { padding-left:20px; margin:8px 0; }
-    li { margin:5px 0; }
-    .item + .item { margin-top:18px; }
-    .tags { display:flex; flex-wrap:wrap; gap:8px; }
-    .tag { background:#eef4ff; color:#1e40af; border:1px solid #dbeafe; padding:5px 10px; border-radius:999px; font-size:13px; }
-    footer { text-align:center; color:var(--muted); padding:24px 8px 8px; font-size:13px; }
-    @media (max-width:700px) { .wrap{margin:16px auto;} .hero{padding:26px 22px;} .layout{grid-template-columns:1fr;} section.wide{grid-column:auto;} section{padding:20px;} }
-    @media print { body{background:#fff;} .wrap{margin:0;max-width:none;} .hero,section{box-shadow:none;break-inside:avoid;} a{color:inherit;} }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Suraj Vijay Kumbhar - AI/ML Python Developer Portfolio and Resume">
+
+    <title>Suraj Vijay Kumbhar | AI/ML Python Developer</title>
+
+    <style>
+        :root {
+            --bg: #f4f7fb;
+            --card: #ffffff;
+            --ink: #172033;
+            --muted: #617087;
+            --accent: #2563eb;
+            --line: #e5eaf2;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.6;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .wrap {
+            max-width: 1050px;
+            margin: 30px auto;
+            padding: 0 18px;
+        }
+
+        /* HEADER */
+
+        .hero {
+            background: linear-gradient(135deg, #14213d, #1e40af);
+            color: white;
+            padding: 35px;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(23,32,51,.12);
+        }
+
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .profile-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            flex-shrink: 0;
+        }
+
+        .hero h1 {
+            margin: 0 0 5px;
+            font-size: clamp(26px, 5vw, 40px);
+            line-height: 1.2;
+        }
+
+        .role {
+            color: #dbeafe;
+            font-size: 17px;
+            margin: 8px 0 16px;
+        }
+
+        .contact {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 18px;
+            font-size: 14px;
+        }
+
+        .contact a {
+            color: white;
+        }
+
+        /* MAIN LAYOUT */
+
+        .layout {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        section {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 14px;
+            padding: 24px;
+            box-shadow: 0 4px 14px rgba(23,32,51,.04);
+        }
+
+        .wide {
+            grid-column: 1 / -1;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin: 0 0 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--line);
+            text-transform: uppercase;
+            letter-spacing: .04em;
+            color: #1e40af;
+        }
+
+        h3 {
+            font-size: 16px;
+            margin: 0 0 5px;
+        }
+
+        p {
+            margin: 7px 0;
+        }
+
+        .muted {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin: 8px 0;
+        }
+
+        li {
+            margin: 6px 0;
+        }
+
+        .item + .item {
+            margin-top: 20px;
+        }
+
+        .project-title {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .tech {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 8px;
+        }
+
+        /* SKILLS */
+
+        .skill-row {
+            margin-bottom: 13px;
+        }
+
+        .skill-row strong {
+            display: block;
+            margin-bottom: 3px;
+        }
+
+        /* DOWNLOAD BUTTON */
+
+        .download-btn {
+            display: block;
+            width: fit-content;
+            margin: 25px auto;
+            background: #2563eb;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: .3s;
+        }
+
+        .download-btn:hover {
+            background: #1e40af;
+            color: white;
+            text-decoration: none;
+            transform: translateY(-2px);
+        }
+
+        footer {
+            text-align: center;
+            color: var(--muted);
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        /* MOBILE RESPONSIVE */
+
+        @media (max-width: 700px) {
+
+            .wrap {
+                margin: 15px auto;
+            }
+
+            .hero {
+                padding: 25px 18px;
+            }
+
+            .hero-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .profile-photo {
+                width: 125px;
+                height: 125px;
+            }
+
+            .contact {
+                justify-content: center;
+            }
+
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            .wide {
+                grid-column: auto;
+            }
+
+            section {
+                padding: 20px;
+            }
+        }
+
+        /* PRINT */
+
+        @media print {
+            body {
+                background: white;
+            }
+
+            .wrap {
+                margin: 0;
+                max-width: none;
+            }
+
+            .hero, section {
+                box-shadow: none;
+                break-inside: avoid;
+            }
+
+            .download-btn {
+                display: none;
+            }
+        }
+
+    </style>
 </head>
+
 <body>
-  <main class="wrap">
+
+<main class="wrap">
+
+    <!-- HEADER WITH PROFILE PHOTO -->
+
     <header class="hero">
-      <h1>Suraj Vijay Kumbhar</h1>
-      <p class="role">Entry-Level Software Developer | Data Analyst</p>
-      <div class="contact">
-        <a href="tel:+919922716247">+91 99227 16247</a>
-        <a href="mailto:surajkumbhar77777@gmail.com">surajkumbhar77777@gmail.com</a>
-        <a href="https://www.linkedin.com/in/surajkumbhar247" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/surajkumbhar247" target="_blank" rel="noopener">GitHub</a>
-      </div>
+
+        <div class="hero-content">
+
+            <img
+                src="My_photo.jpg"
+                alt="Suraj Vijay Kumbhar"
+                class="profile-photo"
+            >
+
+            <div>
+
+                <h1>SURAJ VIJAY KUMBHAR</h1>
+
+                <p class="role">
+                    AI/ML Python Developer | Machine Learning | NLP & Generative AI
+                </p>
+
+                <div class="contact">
+
+                    <a href="mailto:surajkumbhar77777@gmail.com">
+                        surajkumbhar77777@gmail.com
+                    </a>
+
+                    <a href="tel:+919922716247">
+                        +91-9922716247
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/surajkumbhar247"
+                       target="_blank" rel="noopener">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://github.com/surajkumbhar247"
+                       target="_blank" rel="noopener">
+                        GitHub
+                    </a>
+
+                    <span>Pune, Maharashtra, India</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
     </header>
 
+
     <div class="layout">
-      <section class="wide">
-        <h2>Profile Summary</h2>
-        <p>Computer Engineering graduate (2026) with hands-on experience in Python, SQL, and Machine Learning. Skilled in data cleaning, analysis, and visualization using Pandas and NumPy. Completed Full Stack Python Development with Data Analytics training and seeking an entry-level Software Developer or Data Analyst opportunity.</p>
-      </section>
 
-      <section>
-        <h2>Technical Skills</h2>
-        <div class="item"><h3>Programming</h3><p>Python, SQL, OOP</p></div>
-        <div class="item"><h3>Libraries & Frameworks</h3><p>NumPy, Pandas, Matplotlib, Seaborn</p></div>
-        <div class="item"><h3>Data & Technology</h3><p>Machine Learning, Artificial Intelligence, Data Analysis, DSA, Databases, REST APIs, Git</p></div>
-        <div class="item"><h3>Web Technologies</h3><p>HTML, CSS, JavaScript</p></div>
-        <div class="item"><h3>Tools</h3><p>MS Excel, Power BI, PowerPoint, VS Code, Jupyter Notebook</p></div>
-      </section>
+        <!-- PROFESSIONAL SUMMARY -->
 
-      <section>
-        <h2>Education</h2>
-        <div class="item">
-          <h3>Bachelor of Engineering – Computer Engineering</h3>
-          <p>G S Moze College of Engineering, Balewadi, Pune</p>
-          <p class="muted">Savitribai Phule Pune University | 2022–2026</p>
-          <p><strong>CGPA: 8.32 / 10</strong></p>
-        </div>
-        <div class="item">
-          <h3>RS English Medium Junior College</h3>
-          <p class="muted">2021–2022 | 80.00%</p>
-        </div>
-        <div class="item">
-          <h3>SR English Medium School</h3>
-          <p class="muted">2019–2020 | 81.40%</p>
-        </div>
-      </section>
+        <section class="wide">
 
-      <section class="wide">
-        <h2>Projects</h2>
-        <div class="item">
-          <h3>Online Banking System <span class="muted">| Web-Based Management System</span></h3>
-          <p class="muted">Tech stack: Python, SQL, HTML, CSS, JavaScript</p>
-          <ul>
-            <li>Designed and developed a full-stack web-based banking system supporting secure transactions and reliable data transfer.</li>
-            <li>Implemented SQL-based database management for account records, transaction history, and user authentication.</li>
-            <li>Built a clean, functional front-end interface using HTML, CSS, and JavaScript.</li>
-          </ul>
-        </div>
-        <div class="item">
-          <h3>Car Price Prediction <span class="muted">| Machine Learning Application</span></h3>
-          <p class="muted">Tech stack: Python, Pandas, NumPy, Linear Regression</p>
-          <ul>
-            <li>Developed a machine learning project to predict car prices using Linear Regression.</li>
-            <li>Prepared vehicle data by handling missing values, removing outliers, and encoding categorical features.</li>
-            <li>Worked with a dataset of 10,000+ vehicle records and evaluated model performance using R² score and RMSE.</li>
-          </ul>
-        </div>
-      </section>
+            <h2>Professional Summary</h2>
 
-      <section>
-        <h2>Certifications</h2>
-        <ul>
-          <li>Python Masterclass – Udemy</li>
-          <li>Deloitte Data Analytics Job Simulation – Forage</li>
-          <li>Python Programming Virtual Internship (Training) – CodeTech IT Solution</li>
-        </ul>
-      </section>
+            <p>
+                AI/ML Python Developer with a strong foundation in Python,
+                SQL, and Scikit-learn, focused on building data-driven and
+                production-minded applications. Hands-on experience in data
+                preprocessing, feature engineering, model training and
+                evaluation, REST API development, and LLM/RAG-based solutions.
+                Comfortable writing clean, documented, Git-versioned code and
+                designing with data privacy in mind. 2026 Computer Engineering
+                graduate (8.32 CGPA) eager to build reliable ML and Generative
+                AI solutions for healthcare products.
+            </p>
 
-      <section>
-        <h2>Volunteering</h2>
-        <h3>Student Contributor – Google Developer Student Club (GDSC)</h3>
-        <p class="muted">College Club</p>
-        <p>Collaborated with peers on technology-focused initiatives and discussions. Helped coordinate study groups and organize sessions on development tools and practices.</p>
-      </section>
+        </section>
+
+
+        <!-- SKILLS -->
+
+        <section>
+
+            <h2>Skills</h2>
+
+            <div class="skill-row">
+                <strong>Programming</strong>
+                <p>Python, SQL, Object-Oriented Programming (OOPS)</p>
+            </div>
+
+            <div class="skill-row">
+                <strong>Machine Learning</strong>
+                <p>
+                    Regression, Classification, Clustering,
+                    Feature Engineering, Model Evaluation
+                    (R2, RMSE, Precision/Recall, F1-Score)
+                </p>
+            </div>
+
+            <div class="skill-row">
+                <strong>NLP & Generative AI</strong>
+                <p>
+                    LLMs, Retrieval-Augmented Generation (RAG),
+                    LangChain, Hugging Face, OpenAI API
+                </p>
+            </div>
+
+            <div class="skill-row">
+                <strong>Python Stack</strong>
+                <p>
+                    NumPy, Pandas, Scikit-learn,
+                    Matplotlib, Seaborn
+                </p>
+            </div>
+
+            <div class="skill-row">
+                <strong>APIs & Databases</strong>
+                <p>
+                    REST APIs, JSON, FastAPI, MySQL, PL/SQL
+                </p>
+            </div>
+
+            <div class="skill-row">
+                <strong>Tools</strong>
+                <p>
+                    Git, GitHub, VS Code,
+                    Jupyter Notebook, Docker (basic)
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- EDUCATION -->
+
+        <section>
+
+            <h2>Education</h2>
+
+            <div class="item">
+
+                <h3>G S Moze College of Engineering, Balewadi, Pune</h3>
+
+                <p class="muted">2022 – 2026</p>
+
+                <p>Bachelor of Engineering in Computer Engineering</p>
+
+                <p><strong>CGPA: 8.32 / 10</strong></p>
+
+                <p class="muted">
+                    Savitribai Phule Pune University
+                </p>
+
+            </div>
+
+            <div class="item">
+
+                <h3>RS English Medium Junior College</h3>
+
+                <p class="muted">2021 – 2022</p>
+
+                <p>Higher Secondary Certificate (HSC)</p>
+
+                <p><strong>80.00%</strong></p>
+
+            </div>
+
+            <div class="item">
+
+                <h3>SR English Medium School</h3>
+
+                <p class="muted">2019 – 2020</p>
+
+                <p>Secondary School Certificate (SSC)</p>
+
+                <p><strong>81.40%</strong></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECTS -->
+
+        <section class="wide">
+
+            <h2>Projects</h2>
+
+            <!-- PROJECT 1 -->
+
+            <div class="item">
+
+                <div class="project-title">
+
+                    <h3>Healthcare Claims Classification API</h3>
+
+                </div>
+
+                <p class="tech">
+                    Python, Pandas, Scikit-learn, FastAPI, SQL, Git
+                </p>
+
+                <ul>
+
+                    <li>
+                        Built a classification model to predict claim
+                        approval/denial on a public synthetic healthcare
+                        claims dataset (no real patient data) with claims,
+                        eligibility, and provider fields.
+                    </li>
+
+                    <li>
+                        Performed data cleaning, missing-value handling,
+                        categorical encoding, and feature engineering;
+                        evaluated using Accuracy, Precision, Recall,
+                        and F1-Score.
+                    </li>
+
+                    <li>
+                        Deployed the trained model as a REST API (FastAPI)
+                        with JSON request/response and stored prediction
+                        logs in a SQL database.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="item">
+
+                <h3>Healthcare Document Q&A Assistant (RAG)</h3>
+
+                <p class="tech">
+                    Python, LangChain, Hugging Face, OpenAI API, FAISS
+                </p>
+
+                <ul>
+
+                    <li>
+                        Developed a Retrieval-Augmented Generation
+                        application to answer questions over public
+                        healthcare policy and benefits documents using
+                        embeddings and a vector store.
+                    </li>
+
+                    <li>
+                        Implemented document chunking, semantic retrieval,
+                        and prompt design to return source-grounded answers.
+                    </li>
+
+                    <li>
+                        Designed the pipeline to avoid storing or logging
+                        personal data, following privacy-by-design practices
+                        relevant to HIPAA-style environments.
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="item">
+
+                <h3>Predictive Vehicle Valuation Pipeline (Car Price Prediction)</h3>
+
+                <p class="tech">
+                    Python, Pandas, NumPy, Scikit-learn
+                </p>
+
+                <ul>
+
+                    <li>
+                        Built a supervised Machine Learning pipeline on
+                        10,000+ vehicle records to automate price estimation
+                        and identify key feature correlations.
+                    </li>
+
+                    <li>
+                        Automated preprocessing—missing-value handling,
+                        outlier filtering, categorical encoding—using
+                        Pandas and NumPy.
+                    </li>
+
+                    <li>
+                        Trained and evaluated regression models using
+                        R2 score and Root Mean Squared Error (RMSE)
+                        to measure prediction accuracy.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- POSITION OF RESPONSIBILITY -->
+
+        <section>
+
+            <h2>Position of Responsibility</h2>
+
+            <div class="item">
+
+                <h3>Student Contributor</h3>
+
+                <p class="muted">Jan 2024 – May 2025</p>
+
+                <p>
+                    Google Developer Student Club (GDSC) –
+                    GS Moze College of Engineering
+                </p>
+
+                <ul>
+
+                    <li>
+                        Collaborated with peers on technical initiatives,
+                        project discussions, and coding problem-solving sessions.
+                    </li>
+
+                    <li>
+                        Coordinated study groups and supported peer learning
+                        workshops, strengthening teamwork and communication skills.
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </section>
+
+
+        <!-- CERTIFICATIONS -->
+
+        <section>
+
+            <h2>Certifications</h2>
+
+            <ul>
+
+                <li>
+                    Deloitte Data Analytics Job Simulation – Forage (Jan 2026)
+                </li>
+
+                <li>
+                    Udemy Certified Python Masterclass – Udemy
+                </li>
+
+                <li>
+                    Python Programming Virtual Internship (Training)
+                    – CodeTech IT Solution
+                </li>
+
+            </ul>
+
+        </section>
+
     </div>
-    <footer>© 2026 Suraj Vijay Kumbhar · Resume Website</footer>
-    <a href="Suraj__Resume%20(1).pdf" download="Suraj_Resume.pdf" class="download-btn">
-    Download Resume
-</a>
-  </main>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+        © 2026 Suraj Vijay Kumbhar | AI/ML Python Developer
+    </footer>
+
+
+    <!-- DOWNLOAD RESUME -->
+
+    <a
+        href="Suraj_Resume_AIML.pdf"
+        download="Suraj_Resume_AIML.pdf"
+        class="download-btn"
+    >
+        Download Resume
+    </a>
+
+</main>
+
 </body>
 </html>
